@@ -1,0 +1,29 @@
+Pedagom — conditions de diffusion
+Version 0.5.2 — 12/12/2026
+
+1. Gratuité. Le logiciel est mis à disposition gratuitement pendant la phase
+   de test, pour un usage professionnel.
+
+2. Ce que vous pouvez faire. Installer le logiciel sur vos postes, l'utiliser,
+   sauvegarder vos données, produire les documents qu'il génère (fiches,
+   tests, bilans, rapports) et les diffuser, y compris à vos élèves, aux
+   familles et à votre établissement.
+
+3. Ce que vous ne pouvez pas faire. Revendre, louer ou prêter le logiciel ;
+   redistribuer le paquet ou une version modifiée ; le présenter comme votre
+   travail ; retirer les mentions de copyright et de licence.
+
+4. Vos données vous appartiennent. Elles restent dans le dossier que vous
+   choisissez sur votre poste. L'auteur n'y a pas accès et ne les reçoit pas.
+
+5. Mises à jour. Elles sont signées et vérifiées avant installation ; vous
+   pouvez les refuser.
+
+6. Garantie. Le logiciel est fourni « en l'état », sans garantie de résultat.
+   Les données restent exportables à tout moment.
+
+7. Évolution. Ces conditions peuvent changer à l'occasion d'une version
+   majeure ; celles qui s'appliquent sont celles livrées avec la version que
+   vous utilisez.
+
+© 2026 — tous droits réservés hors des autorisations ci-dessus.
