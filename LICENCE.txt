@@ -1,29 +1,46 @@
-Pedagom — conditions de diffusion
-Version 0.5.2 — 12/12/2026
+Pedagom — conditions d'utilisation
+Version 0.5.5 — décembre 2026
 
-1. Gratuité. Le logiciel est mis à disposition gratuitement pendant la phase
-   de test, pour un usage professionnel.
+Pedagom est un logiciel de travail pour professeur : emploi du temps,
+séquences, évaluations, calcul mental, photocopies, rapports et bulletins.
+Il est distribué gratuitement, en l'état, pendant sa phase de test.
 
-2. Ce que vous pouvez faire. Installer le logiciel sur vos postes, l'utiliser,
-   sauvegarder vos données, produire les documents qu'il génère (fiches,
-   tests, bilans, rapports) et les diffuser, y compris à vos élèves, aux
-   familles et à votre établissement.
+1. GRATUITÉ. Le logiciel est mis à disposition gratuitement, pour un usage
+   professionnel comme personnel. Aucun paiement, aucune inscription, aucune
+   clé de licence.
 
-3. Ce que vous ne pouvez pas faire. Revendre, louer ou prêter le logiciel ;
+2. CE QUE VOUS POUVEZ FAIRE. Installer Pedagom sur les postes de votre
+   choix, l'utiliser, sauvegarder vos données, produire les documents qu'il
+   génère (fiches, tests, bilans, rapports, bulletins) et les diffuser, y
+   compris à vos élèves, aux familles et à votre établissement.
+
+3. CE QUE VOUS NE POUVEZ PAS FAIRE. Revendre, louer ou prêter le logiciel ;
    redistribuer le paquet ou une version modifiée ; le présenter comme votre
-   travail ; retirer les mentions de copyright et de licence.
+   travail ; retirer les mentions de copyright et de licence. Le code n'est
+   pas publié sous licence libre : le fait qu'il soit lisible dans le paquet
+   ne vaut pas autorisation de le réutiliser.
 
-4. Vos données vous appartiennent. Elles restent dans le dossier que vous
-   choisissez sur votre poste. L'auteur n'y a pas accès et ne les reçoit pas.
+4. VOS DONNÉES VOUS APPARTIENNENT. Elles restent dans le dossier que vous
+   choisissez sur votre poste (par exemple ~/Documents/Pedagom ou un dossier
+   synchronisé) et ne sont jamais transmises à l'auteur. L'application ne
+   consulte sur le réseau que le manifeste de mise à jour, qui ne transporte
+   aucune donnée personnelle. Si vous activez les fonctions d'assistance par
+   IA, les textes que vous leur soumettez partent vers le fournisseur que
+   vous avez vous-même configuré.
 
-5. Mises à jour. Elles sont signées et vérifiées avant installation ; vous
-   pouvez les refuser.
+5. MISES À JOUR. Elles sont signées et vérifiées avant installation ; vous
+   pouvez les refuser. Une mise à jour remplace la version précédente sans
+   toucher à vos données.
 
-6. Garantie. Le logiciel est fourni « en l'état », sans garantie de résultat.
-   Les données restent exportables à tout moment.
+6. GARANTIE. Le logiciel est fourni « en l'état », sans garantie de résultat
+   ni d'assistance. Vos données restent lisibles et exportables à tout moment
+   (dossier en clair, sauvegardes horodatées) : vous n'êtes jamais enfermé
+   dans ce logiciel.
 
-7. Évolution. Ces conditions peuvent changer à l'occasion d'une version
+7. ÉVOLUTION. Ces conditions peuvent changer à l'occasion d'une version
    majeure ; celles qui s'appliquent sont celles livrées avec la version que
    vous utilisez.
 
 © 2026 — tous droits réservés hors des autorisations ci-dessus.
+Les licences des composants tiers embarqués sont décrites dans
+LICENCES.md (livré avec le logiciel).
